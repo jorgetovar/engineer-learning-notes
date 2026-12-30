@@ -32,8 +32,11 @@ Share is what motivates me to write my notes in this repository. Thanks to [Yevg
 
 ## Latest
 
+- [The Best Model Isn’t Enough: Better Context and Prompts for AI Agents](https://github.com/jorgetovar/engineer-learning-notes/blob/main/software/ai-agent-context-prompts.md)
 - [Claude Code Authentication: Subscription, API Key, Amazon Bedrock, and Claude Platform on AWS](https://github.com/jorgetovar/engineer-learning-notes/blob/main/software/claude-code-authentication.md)
 - [Building Production AI Agents on AWS Bedrock](https://github.com/jorgetovar/engineer-learning-notes/blob/main/software/bedrock-agents-production.md)
+- [Building a Scalable and Resilient Architecture on AWS](https://github.com/jorgetovar/engineer-learning-notes/blob/main/software/scalable-resilient-architecture-aws.md)
+- [How to Deploy a Serverless Application Using Terragrunt](https://github.com/jorgetovar/engineer-learning-notes/blob/main/software/serverless-terragrunt.md)
 - [Project Loom Java](https://github.com/jorgetovar/java-loom-project)
 - [Immutability](https://github.com/jorgetovar/immutability-spike)
 - [Completable Futures](https://github.com/jorgetovar/completable-futures)
@@ -94,10 +97,13 @@ Share is what motivates me to write my notes in this repository. Thanks to [Yevg
 
 ## AWS / Cloud
 
+- [The Best Model Isn’t Enough: Better Context and Prompts for AI Agents](https://github.com/jorgetovar/engineer-learning-notes/blob/main/software/ai-agent-context-prompts.md)
 - [Claude Code Authentication: Subscription, API Key, Amazon Bedrock, and Claude Platform on AWS](https://github.com/jorgetovar/engineer-learning-notes/blob/main/software/claude-code-authentication.md)
 - [Building Production AI Agents on AWS Bedrock](https://github.com/jorgetovar/engineer-learning-notes/blob/main/software/bedrock-agents-production.md)
 - [Bedrock Inference Profiles and Cost Visibility](https://github.com/jorgetovar/engineer-learning-notes/blob/main/software/bedrock-inference-profiles.md)
 - [AWS IAM Identity Center (SSO)](https://github.com/jorgetovar/engineer-learning-notes/blob/main/software/aws-iam-identity-center.md)
+- [Building a Scalable and Resilient Architecture on AWS](https://github.com/jorgetovar/engineer-learning-notes/blob/main/software/scalable-resilient-architecture-aws.md)
+- [How to Deploy a Serverless Application Using Terragrunt](https://github.com/jorgetovar/engineer-learning-notes/blob/main/software/serverless-terragrunt.md)
 - [AWS Tips for Scalable Applications](https://github.com/jorgetovar/engineer-learning-notes/blob/main/software/aws-tips-scalable.md)
 - [Things to Keep in Mind on AWS](https://github.com/jorgetovar/engineer-learning-notes/blob/main/software/things-to-keep-in-mind-aws.md)
 - [Provisioned Concurrency](https://github.com/jorgetovar/engineer-learning-notes/blob/main/software/provisioned-concurrency.md)
