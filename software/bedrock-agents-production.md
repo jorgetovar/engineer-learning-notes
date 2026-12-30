@@ -1,4 +1,4 @@
-# Building Production AI Agents on AWS Bedrock — Architecture and Code Decisions Worth Keeping in Mind
+# How I Built a Serverless Rental Agent with Strands and Amazon Bedrock
 
 ## The Context
 

@@ -1,4 +1,4 @@
-# Claude Code Authentication: Subscription, API Key, Amazon Bedrock, and Claude Platform on AWS
+# Claude Code Authentication: 4 Options for Teams
 
 I'm a big fan of using Claude and Claude Code for development. Many organizations are currently using these tools to improve developer productivity and ultimately build better products. Our role and our tools have changed — we went from powerful autocomplete to autonomous agents that can refactor, review, and implement features, most of the time better than we can on our own.
 
