@@ -1,4 +1,4 @@
-# Bedrock Inference Profiles — From Flying Blind to Understanding Your AWS Bedrock Usage in Detail
+# Track Amazon Bedrock Costs by App and Team with Inference Profiles
 
 Every organization is using Claude, Codex, Cursor, Cline, and many other wonderful tools right now to improve team productivity and, by a rippling effect, the products they ship. Most of these tools are developer-oriented, but a new generation of applications has been increasingly growing in numbers — agentic applications.
 
